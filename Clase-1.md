@@ -22,4 +22,15 @@
 
 ## Configuración entorno con Vite y Node.js
 
+- Node.js: herramienta esencial para usar npm (Node Package Manager), permite instalar paquetes y ejecutar comandos como: `npm create vite@latest`
+- Vite: herramienta de compilación que tiene como objetivo proporcionar una experiencia de desarrollo más rápida y ágil para proyectos web modernos
 
+## Introducción a JSX y creación de componentes funcionales
+
+- JSX (JavaScript XML): extensión de JavaScript para escribir código similar a HTML dentro de archivos JavaScript, facilitando la creación de interfaces en React.
+- Los componentes funcionales son bloques reutilizables que devuelven JSX. Por ejemplo:
+```
+function Bienvenida(){
+    return <h1>Bienvenidosa al Curso de ReactJS</h1>;
+}
+```

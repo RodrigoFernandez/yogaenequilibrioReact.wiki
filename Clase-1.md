@@ -29,7 +29,7 @@
 
 - JSX (JavaScript XML): extensión de JavaScript para escribir código similar a HTML dentro de archivos JavaScript, facilitando la creación de interfaces en React.
 - Los componentes funcionales son bloques reutilizables que devuelven JSX. Por ejemplo:
-```
+```jsx
 function Bienvenida(){
     return <h1>Bienvenidosa al Curso de ReactJS</h1>;
 }

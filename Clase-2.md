@@ -30,7 +30,7 @@ Tipos de componentes en React:
 
 ### Esqueleto de un contenedor
 
-```
+```jsx
 export const ComponenteContainer = () => {
 // 1. Acá declararíamos un "estado" para guardar datos
 
@@ -72,7 +72,7 @@ npm install prop-types
 ```
 
 Ejemplo:
-```javascript
+```jsx
 import PropTypes from 'prop-types';
 
 function Saludo({ nombre, edad }) {

@@ -58,3 +58,46 @@ return ();
 - Reutilización: permite crear componentes genéricos adaptables a diferentes contextos.
 - Modularidad: facilita la creación de interfaces complejas a partir de piezas simples.
 - Mantenibilidad: mejora la organización del código y simplifica las actualizaciones.
+
+### PropTypes
+
+Es una herramienta de validación en tiempo de desarrollo, si una prop tiene un tipo incorrecto, se ve una advertencia en la consola.
+Permite asegurar que los componentes reciben las props con el tipo correcto; facilitando el debugging. Además documenta el componente, para los desarrolladores que puedan necesitar usar el componente. Suele usarse con Javascript, si se usa TypeScript se usan los tipos de TypeScript.
+
+#### Como usar PropTypes
+
+Se debe instalar el paquete prop-types:
+```bash
+npm install prop-types
+```
+
+Ejemplo:
+```javascript
+import PropTypes from 'prop-types';
+
+function Saludo({ nombre, edad }) {
+  return <h1>Hola {nombre}, tenés {edad} años</h1>;
+}
+
+// Definición de tipos
+Saludo.propTypes = {
+  nombre: PropTypes.string.isRequired,
+  edad: PropTypes.number
+};
+```
+
+#### Tipos más comunes
+
+```javascript
+PropTypes.string       // Cadena de texto
+PropTypes.number       // Número
+PropTypes.bool         // Booleano
+PropTypes.func         // Función
+PropTypes.array        // Array
+PropTypes.object       // Objeto
+PropTypes.node         // Cualquier cosa que se pueda renderizar (elemento, string, número, etc.)
+PropTypes.element      // Un elemento de React
+PropTypes.oneOf([...]) // Uno de estos valores
+PropTypes.shape({})    // Objeto con una forma específica
+PropTypes.arrayOf(...) // Array con elementos de un tipo específico
+```

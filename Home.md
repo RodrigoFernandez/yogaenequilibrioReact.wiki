@@ -1,6 +1,6 @@
 Welcome to the yogaenequilibrioReact wiki!
 
-## Clase
+## Clases
 
 - [Clase 1](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-1)
 - [Clase 2](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-2)

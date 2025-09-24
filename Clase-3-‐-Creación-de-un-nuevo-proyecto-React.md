@@ -1,6 +1,4 @@
-# Clase 3
-
-## Creación de un nuevo proyecto React
+# Creación de un nuevo proyecto React
 
 ```bash
 npm create vite@latest <nombre_proyecto> --template react

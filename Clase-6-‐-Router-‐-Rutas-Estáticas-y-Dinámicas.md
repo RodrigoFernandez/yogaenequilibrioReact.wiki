@@ -7,7 +7,7 @@ Se debe instalar la librería en el proyecto, así:
 npm install react-router-dom
 ```
 
-Ejemplo de uso:
+Ejemplo de uso en main.jsx:
 ```javascript
 import ReactDOM from 'react-dom/client';
 import App from './App';

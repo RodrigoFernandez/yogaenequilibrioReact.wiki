@@ -10,3 +10,4 @@ Welcome to the yogaenequilibrioReact wiki!
 - [Clase 6 ‐ Router ‐ Rutas Estáticas y Dinámicas](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-6-%E2%80%90-Router-%E2%80%90-Rutas-Est%C3%A1ticas-y-Din%C3%A1micas)
 - [Clase 7 ‐ Rutas Dinámicas y Protegidas](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-7-%E2%80%90-Rutas-Din%C3%A1micas-y-Protegidas)
 - [Clase 8 ‐ Introducción a Context API](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-8-%E2%80%90-Introducci%C3%B3n-a-Context-API)
+- [Clase 9 ‐ Autenticación de usuarios](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-9-%E2%80%90-Autenticaci%C3%B3n-de-usuarios)

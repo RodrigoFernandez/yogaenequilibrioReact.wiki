@@ -12,6 +12,7 @@ Welcome to the yogaenequilibrioReact wiki!
 - [Clase 8 ‐ Introducción a Context API](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-8-%E2%80%90-Introducci%C3%B3n-a-Context-API)
 - [Clase 9 ‐ Autenticación de usuarios](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-9-%E2%80%90-Autenticaci%C3%B3n-de-usuarios)
 - [Clase 10 ‐ Creación de Productos ‐ Formulario y Validación](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-10-%E2%80%90-Creaci%C3%B3n-de-Productos-%E2%80%90-Formulario-y-Validaci%C3%B3n)
+- [Clase 11 ‐ Leer, Actualizar y Eliminar productos](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-11-%E2%80%90-Leer,-Actualizar-y-Eliminar-productos)
 
 ## Postman Mock Servers
 

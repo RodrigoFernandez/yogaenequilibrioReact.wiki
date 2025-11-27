@@ -16,4 +16,4 @@ Welcome to the yogaenequilibrioReact wiki!
 - [Clase 12 ‐ Implementación del CRUD Completo](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-12-%E2%80%90-Implementaci%C3%B3n-del-CRUD-Completo)
 - [Clase 13 ‐ Estilización con Bootstrap o styled‐components](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-13-%E2%80%90-Estilizaci%C3%B3n-con-Bootstrap-o-styled%E2%80%90components)
 - [Clase 14 ‐ Diseño Responsivo y UX](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-14-%E2%80%90-Dise%C3%B1o-Responsivo-y-UX)
-
+- [Clase 15 ‐ Despliegue de la Aplicación](https://github.com/RodrigoFernandez/yogaenequilibrioReact/wiki/Clase-15-%E2%80%90-Despliegue-de-la-Aplicaci%C3%B3n)
